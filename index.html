@@ -1,1 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Mif Fan D'anime (ou Pas🌝) - Chaîne WhatsApp</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #00c6ff 0%, #0072ff 50%, #11998e 100%);
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --whatsapp-green: #25D366;
+            --whatsapp-dark: #128C7E;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+        }
 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg-gradient);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: var(--text-dark);
+        }
+
+        .container {
+            background: var(--card-bg);
+            max-width: 550px;
+            width: 100%;
+            border-radius: 28px;
+            padding: 35px 25px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .badge-date {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 5px 14px;
+            border-radius: 20px;
+            margin-bottom: 18px;
+        }
+
+        .pp-wrapper {
+            display: block;
+            width: 135px;
+            height: 135px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(45deg, #25D366, #00c6ff, #ffbe0b);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+            transition: transform 0.3s ease;
+        }
+
+        .pp-wrapper:hover {
+            transform: scale(1.05);
+        }
+
+        .pp-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 50%;
+            background-color: #00c6ff;
+            display: block;
+        }
+
+        h1 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.85rem;
+            color: #0f172a;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .vibe-box {
+            background: #f8fafc;
+            border: 2px dashed #cbd5e1;
+            border-radius: 18px;
+            padding: 18px;
+            margin-bottom: 22px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #334155;
+        }
+
+        .camion-banner {
+            margin-top: 12px;
+            padding: 8px 12px;
+            background: linear-gradient(90deg, #1e293b, #334155);
+            color: #fff;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 25px;
+        }
+
+        .tag {
+            background: #ecfdf5;
+            color: #047857;
+            border: 1px solid #a7f3d0;
+            padding: 5px 12px;
+            border-radius: 12px;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+
+        .admins-section {
+            text-align: left;
+            margin-bottom: 28px;
+        }
+
+        .admins-title {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            text-align: center;
+            color: #0f172a;
+        }
+
+        .admin-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+            transition: transform 0.2s ease;
+        }
+
+        .admin-card:hover {
+            transform: translateX(5px);
+            border-color: #25D366;
+        }
+
+        .admin-icon {
+            font-size: 1.6rem;
+            min-width: 36px;
+            text-align: center;
+        }
+
+        .admin-text {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #1e293b;
+        }
+
+        .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            background: var(--whatsapp-green);
+            color: white;
+            text-decoration: none;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            padding: 16px 24px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+            transition: all 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--whatsapp-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 14px 30px rgba(18, 140, 126, 0.45);
+        }
+
+        .footer-note {
+            margin-top: 15px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <span class="badge-date">📅 Créée le 09/10/2026 à 22:02</span>
+
+        <div class="pp-wrapper">
+            <img src="pp.jpeg" alt="PP La Mif Fan D'anime" class="pp-img" onerror="this.src='https://zobj.net'">
+        </div>
+
+        <h1>La Mif Fan D'anime<br>(ou Pas🌝)</h1>
+
+        <div class="tags">
+            <span class="tag">😂 Mèmes drôles</span>
+            <span class="tag">🖼️ Fonds d'écran</span>
+            <span class="tag">✨ Stickers</span>
+            <span class="tag">🎌 Animes</span>
+            <span class="tag">🌴 100% Chill</span>
+        </div>
+
+        <div class="vibe-box">
+            <p>Ici on est chill, on rigole, il y a des mèmes drôles, des fonds d'écran, des stickers, ça parle d'anime et surtout, on se détend et profitez 😁</p>
+            <div class="camion-banner">
+                🚐 &lt;---- ✨✨🪼🌿🌊🔥 (dans mon camion😈)
+            </div>
+        </div>
+
+        <div class="admins-section">
+            <h2 class="admins-title">👑 L'équipe des Admins</h2>
+
+            <div class="admin-card">
+                <div class="admin-icon">💫</div>
+                <div class="admin-text">Moi le proprio le magnificent 🗿</div>
+            </div>
+
+            <div class="admin-card">
+                <div class="admin-icon">😜</div>
+                <div class="admin-text">Le mangeur de caca 💩 <small style="color:#64748b;">(c'est lui qui a confirmé🤣)</small></div>
+            </div>
+
+            <div class="admin-card">
+                <div class="admin-icon">🚲</div>
+                <div class="admin-text">Pas très actif mais super sympa 😁</div>
+            </div>
+
+            <div class="admin-card">
+                <div class="admin-icon">🦧</div>
+                <div class="admin-text">L'admin mystère qui a accepté d'être admin mais qui n'a pas posté une seule fois</div>
+            </div>
+        </div>
+
+        <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="cta-btn">
+            🚀 Rejoindre la chaîne WhatsApp
+        </a>
+
+        <p class="footer-note">Clique sur le bouton pour embarquer dans le camion !</p>
+    </div>
+
+</body>
+</html>
